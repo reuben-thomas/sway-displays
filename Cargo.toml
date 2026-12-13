@@ -4,8 +4,8 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-clap = "4.5.7"
+clap = "4.6.10"
 dirs = "7.0.0"
-serde = "1.0.203"
+serde = "1.0.230"
 serde_yaml = "0.9.34"
 swayipc = "4.0.0"
